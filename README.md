@@ -58,7 +58,7 @@ Extracts data from mixed document images. Cheap models go first, deterministic c
 
 | Game | Built with | What it is |
 |---|---|---|
-| [Devil May Cry: Combat Prototype](https://gyvn.itch.io/devil-may-cry) | Unity, C# | Fan-made hack-and-slash prototype with chained combos and dodge cancels |
+| [Devil May Cry](https://gyvn.itch.io/devil-may-cry) | Unity, C# | Fan-made hack-and-slash prototype with chained combos and dodge cancels |
 | [Last Patient](https://gyvn.itch.io/last-patient) | Unity, C# | PS1-style horror. You wake up alone in an abandoned hospital |
 | [The Break](https://gyvn.itch.io/the-break) | Unity, C# | A short narrative game about a semester break that slowly wears you down |
 | [Cute To Kill](https://gyvn.itch.io/cute-to-kill) | Godot | Endless arena FPS where adorable enemies try to push you off the map |
