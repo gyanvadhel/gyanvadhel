@@ -34,13 +34,10 @@ A community where new creators in India post their first work: art, photos, desi
 - Automatic website screenshots, plus an admin review studio for listings
 - End-to-end tests for submissions, covers, creators, videos and sign-in
 
-### TableBook: exhibition stall booking
-`Node.js` `Express` `PostgreSQL` `SVG` · [Live](https://bookthattable.vercel.app)
+### The Third Space: arts and poetry community
+`Community` `Open mics` `In progress` · [Preview](https://thethirdspacee.vercel.app)
 
-Book a stall on an interactive floor plan drawn to scale in real-world feet.
-
-- Admin editor with snap grids, smart guides and tracing over scanned venue plans
-- Geometry, placement, validation and unit conversion tested with Vitest
+Working on a community for arts and poetry in Ahmedabad, built around open mics in a different café each time. People bring one piece they made, such as a poem, song, story or drawing, and share where it came from. I'm building the website.
 
 ### Hierarchical LLM Routing Pipeline
 `Python` `LLM routing` `Vision` · [Code](https://github.com/gyanvadhel/Hierarchical-LLM-Routing-Pipeline)
