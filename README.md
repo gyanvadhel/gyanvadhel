@@ -46,8 +46,7 @@ Extracts data from mixed document images. Cheap models go first, deterministic c
 
 ### Also built
 
-- **[TixGen](https://tixgen.onrender.com)**: generates print-ready Housie tickets as PDFs (Python, Flask)
-- **Meditation bio-signal monitor**: ESP32-S3 device that reads ECG and streams live data over WiFi (in progress)
+- **[TixGen](https://tixgen.vercel.app)**: generates print-ready Housie tickets as PDFs (Python, Flask)
 
 ## Games
 
