@@ -2,8 +2,6 @@
 
 CEO of [binopl](https://binopl.com), where we build broadcast video systems. I'm also a full-stack engineer who ships web apps and LLM pipelines, and I make games on the side. Final-year Computer Science student in Ahmedabad, India, graduating May 2027.
 
-**Open to software engineering and AI/ML roles.**
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gyanvadhel@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/gyan-vadhel/)
 [![itch.io](https://img.shields.io/badge/itch.io-FF0B34?style=flat-square&logo=itchdotio&logoColor=white)](https://gyvn.itch.io)
