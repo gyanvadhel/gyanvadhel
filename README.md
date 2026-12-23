@@ -46,7 +46,7 @@ Extracts data from mixed document images. Cheap models go first, deterministic c
 
 ### Also built
 
-- **[TixGen](https://tixgen.vercel.app)**: generates print-ready Housie tickets as PDFs (Python, Flask)
+- **[TixGen]([https://tixgen.vercel.app)]**: generates print-ready Housie tickets as PDFs (Python, Flask)
 
 ## Games
 
